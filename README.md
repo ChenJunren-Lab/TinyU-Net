@@ -4,7 +4,9 @@
 
 Official implementation of the `MICCAI 2024 Oral` paper "[TinyU-Net: Lighter Yet Better U-Net with Cascaded Multi-receptive Fields](https://doi.org/10.1007/978-3-031-72114-4_60)".
 
-🔥 This paper  has been published at `MICCAI 2024` as an `Oral` (2.7% of submissions).
+🔥 This paper  has been published at `MICCAI 2024` as an `Oral` (2.7% of valid submissions).
+
+✨ Our [Neighborhood Self-Dissimilarity Attention for Medical Image Segmentation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/36b80eae70ff629d667f210e13497edf-Abstract-Conference.html) [[Official Implementation](https://github.com/ChenJunren-Lab/Neighborhood-Self-Dissimilarity-Attention)] has been accepted at `NeurIPS 2025` as a `Spotlight` (3% of valid submissions). 
 
 ## BibTex
 ```bibtex
@@ -17,6 +19,14 @@ Official implementation of the `MICCAI 2024 Oral` paper "[TinyU-Net: Lighter Yet
         volume    = {LNCS 15009},
         month     = {October},
         pages     = {626--635}
+}
+
+@InProceedings{Chen_NSDA_NeurIPS2025Spotlight,
+        title     = {Neighborhood Self-Dissimilarity Attention for Medical Image Segmentation},
+        author    = {Chen, Junren and Chen, Rui and Wang, Wei and Cheng, Junlong and Liang, Gang and Zhang, Lei and Chen, Liangyin},
+        year      = {2025},
+        booktitle = {The Thirty-ninth Annual Conference on Neural Information Processing Systems}
+        # todo: add publisher, volume, month, pages
 }
 ```
 
