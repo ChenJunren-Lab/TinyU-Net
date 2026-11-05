@@ -16,7 +16,6 @@ from collections.abc import Sequence
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from utils.runtime import record_model_parameters
 import numpy as np
 from thop import clever_format, profile
 from torchsummary import summary
@@ -133,7 +132,7 @@ class TinyUNet3D(nn.Module):
     def __init__(self, num_classes=2, in_channels=2, channels=(64, 128, 256, 512),
                  cmrf_branches=8):
         super().__init__()
-        record_model_parameters(self, locals())
+        
         self.num_classes = _positive_int(num_classes, "num_classes")
         self.in_channels = _positive_int(in_channels, "in_channels")
         self.cmrf_branches = _positive_int(cmrf_branches, "cmrf_branches")
